@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* Custom scrollbar for webkit */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #101a22;
+}
+::-webkit-scrollbar-thumb {
+    background: #233948;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #1392ec;
+}
+
+/* Background Grid Pattern */
+.bg-grid-pattern {
+    background-image: linear-gradient(to right, #233948 1px, transparent 1px),
+    linear-gradient(to bottom, #233948 1px, transparent 1px);
+    background-size: 40px 40px;
+    mask-image: radial-gradient(circle at center, black 40%, transparent 100%);
+    -webkit-mask-image: radial-gradient(circle at center, black 40%, transparent 100%);
+}
