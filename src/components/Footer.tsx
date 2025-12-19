@@ -11,7 +11,10 @@ export default function Footer() {
             href="#"
           >
             <span className="sr-only">GitHub</span>
-            <span className="material-symbols-outlined group-hover:scale-110 transition-transform">
+            <span
+              aria-hidden="true"
+              className="material-symbols-outlined group-hover:scale-110 transition-transform"
+            >
               terminal
             </span>
           </a>
@@ -20,7 +23,10 @@ export default function Footer() {
             href="#"
           >
             <span className="sr-only">LinkedIn</span>
-            <span className="material-symbols-outlined group-hover:scale-110 transition-transform">
+            <span
+              aria-hidden="true"
+              className="material-symbols-outlined group-hover:scale-110 transition-transform"
+            >
               work
             </span>
           </a>
@@ -29,7 +35,10 @@ export default function Footer() {
             href="#"
           >
             <span className="sr-only">Twitter</span>
-            <span className="material-symbols-outlined group-hover:scale-110 transition-transform">
+            <span
+              aria-hidden="true"
+              className="material-symbols-outlined group-hover:scale-110 transition-transform"
+            >
               alternate_email
             </span>
           </a>
