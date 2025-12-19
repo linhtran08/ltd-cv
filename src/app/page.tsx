@@ -48,13 +48,19 @@ export default function Home() {
             <div className="flex flex-wrap justify-center gap-4 lg:justify-start">
               <button className="flex min-w-[140px] items-center justify-center gap-2 rounded-lg bg-primary h-12 px-6 text-base font-bold text-white shadow-lg shadow-primary/25 transition-all hover:bg-blue-500 hover:shadow-primary/40">
                 <span>View Portfolio</span>
-                <span className="material-symbols-outlined text-[20px]">
+                <span
+                  aria-hidden="true"
+                  className="material-symbols-outlined text-[20px]"
+                >
                   arrow_forward
                 </span>
               </button>
               <button className="flex min-w-[140px] items-center justify-center gap-2 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-surface-dark h-12 px-6 text-base font-bold text-gray-900 dark:text-white shadow-sm transition-all hover:bg-gray-50 dark:hover:bg-[#233948]">
                 <span>Contact Me</span>
-                <span className="material-symbols-outlined text-[20px]">
+                <span
+                  aria-hidden="true"
+                  className="material-symbols-outlined text-[20px]"
+                >
                   mail
                 </span>
               </button>
@@ -62,19 +68,28 @@ export default function Home() {
             {/* Stats / Tech Stack Preview */}
             <div className="mt-4 flex flex-wrap justify-center gap-6 lg:justify-start border-t border-gray-200 dark:border-gray-800 pt-6">
               <div className="flex items-center gap-2 text-gray-500 dark:text-gray-400">
-                <span className="material-symbols-outlined text-primary">
+                <span
+                  aria-hidden="true"
+                  className="material-symbols-outlined text-primary"
+                >
                   code
                 </span>
                 <span className="text-sm font-semibold">Clean Code</span>
               </div>
               <div className="flex items-center gap-2 text-gray-500 dark:text-gray-400">
-                <span className="material-symbols-outlined text-primary">
+                <span
+                  aria-hidden="true"
+                  className="material-symbols-outlined text-primary"
+                >
                   view_in_ar
                 </span>
                 <span className="text-sm font-semibold">3D Web</span>
               </div>
               <div className="flex items-center gap-2 text-gray-500 dark:text-gray-400">
-                <span className="material-symbols-outlined text-primary">
+                <span
+                  aria-hidden="true"
+                  className="material-symbols-outlined text-primary"
+                >
                   psychology
                 </span>
                 <span className="text-sm font-semibold">AI Integration</span>
@@ -102,7 +117,10 @@ export default function Home() {
               {/* Floating Cards / Elements around the model */}
               <div className="absolute -left-4 top-10 flex items-center gap-3 rounded-xl border border-gray-700/50 bg-[#111b22]/90 p-3 shadow-xl backdrop-blur-md animate-[bounce_3s_infinite]">
                 <div className="flex h-8 w-8 items-center justify-center rounded-full bg-green-500/20 text-green-400">
-                  <span className="material-symbols-outlined text-sm">
+                  <span
+                    aria-hidden="true"
+                    className="material-symbols-outlined text-sm"
+                  >
                     check_circle
                   </span>
                 </div>
@@ -113,7 +131,10 @@ export default function Home() {
               </div>
               <div className="absolute -right-4 bottom-20 flex items-center gap-3 rounded-xl border border-gray-700/50 bg-[#111b22]/90 p-3 shadow-xl backdrop-blur-md animate-[bounce_4s_infinite]">
                 <div className="flex h-8 w-8 items-center justify-center rounded-full bg-primary/20 text-primary">
-                  <span className="material-symbols-outlined text-sm">
+                  <span
+                    aria-hidden="true"
+                    className="material-symbols-outlined text-sm"
+                  >
                     database
                   </span>
                 </div>
