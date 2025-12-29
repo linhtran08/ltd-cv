@@ -1,5 +1,14 @@
 @import "tailwindcss";
 
+@theme {
+  --color-primary: #1392ec;
+  --color-background-light: #f6f7f8;
+  --color-background-dark: #101a22;
+  --color-surface-dark: #1a2632;
+
+  /* We can keep other theme extensions here if needed, but primary is the critical one broken */
+}
+
 /* Custom scrollbar for webkit */
 ::-webkit-scrollbar {
     width: 8px;
