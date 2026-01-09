@@ -7,29 +7,38 @@ export default function Footer() {
         </p>
         <div className="flex gap-6">
           <a
-            className="group text-gray-400 transition-colors hover:text-primary"
+            className="group text-gray-400 transition-colors hover:text-primary rounded-lg focus-visible:ring-2 focus-visible:ring-primary focus-visible:outline-hidden"
             href="#"
           >
             <span className="sr-only">GitHub</span>
-            <span className="material-symbols-outlined group-hover:scale-110 transition-transform">
+            <span
+              className="material-symbols-outlined group-hover:scale-110 transition-transform"
+              aria-hidden="true"
+            >
               terminal
             </span>
           </a>
           <a
-            className="group text-gray-400 transition-colors hover:text-primary"
+            className="group text-gray-400 transition-colors hover:text-primary rounded-lg focus-visible:ring-2 focus-visible:ring-primary focus-visible:outline-hidden"
             href="#"
           >
             <span className="sr-only">LinkedIn</span>
-            <span className="material-symbols-outlined group-hover:scale-110 transition-transform">
+            <span
+              className="material-symbols-outlined group-hover:scale-110 transition-transform"
+              aria-hidden="true"
+            >
               work
             </span>
           </a>
           <a
-            className="group text-gray-400 transition-colors hover:text-primary"
+            className="group text-gray-400 transition-colors hover:text-primary rounded-lg focus-visible:ring-2 focus-visible:ring-primary focus-visible:outline-hidden"
             href="#"
           >
             <span className="sr-only">Twitter</span>
-            <span className="material-symbols-outlined group-hover:scale-110 transition-transform">
+            <span
+              className="material-symbols-outlined group-hover:scale-110 transition-transform"
+              aria-hidden="true"
+            >
               alternate_email
             </span>
           </a>
